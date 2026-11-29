@@ -8,6 +8,6 @@
 <sub><i>Daily dose of inspiration quotes provided by [ZenQuotes API](https://zenquotes.io/) and images by [Unsplash](https://unsplash.com/).</i></sub>
 
 
-<blockquote>&ldquo;Most people spend more time and energy going around problems than in trying to solve them.&rdquo; &mdash; <footer>Henry Ford</footer></blockquote>
+<blockquote>&ldquo;What the eye doesn&#039;t see and the mind doesn&#039;t know, doesn&#039;t exist.&rdquo; &mdash; <footer>D. H. Lawrence</footer></blockquote>
 
 </div>
