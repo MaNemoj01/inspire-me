@@ -8,6 +8,6 @@
 <sub><i>Daily dose of inspiration quotes provided by [ZenQuotes API](https://zenquotes.io/) and images by [Unsplash](https://unsplash.com/).</i></sub>
 
 
-<blockquote>&ldquo;The greatest miracle is to be alive.&rdquo; &mdash; <footer>Thich Nhat Hanh</footer></blockquote>
+<blockquote>&ldquo;This is such a short and precious life that it&#039;s really important that you don&#039;t spend it being unhappy.&rdquo; &mdash; <footer>Naval Ravikant</footer></blockquote>
 
 </div>
