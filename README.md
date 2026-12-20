@@ -8,6 +8,6 @@
 <sub><i>Daily dose of inspiration quotes provided by [ZenQuotes API](https://zenquotes.io/) and images by [Unsplash](https://unsplash.com/).</i></sub>
 
 
-<blockquote>&ldquo;In order to be walked over, you have to be lying down.&rdquo; &mdash; <footer>Celestine Chua</footer></blockquote>
+<blockquote>&ldquo;A hut full of laughter is richer than a palace full of sadness.&rdquo; &mdash; <footer>Zen Proverb</footer></blockquote>
 
 </div>
