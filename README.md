@@ -8,6 +8,6 @@
 <sub><i>Daily dose of inspiration quotes provided by [ZenQuotes API](https://zenquotes.io/) and images by [Unsplash](https://unsplash.com/).</i></sub>
 
 
-<blockquote>&ldquo;Forget safety. Live where you fear to live.&rdquo; &mdash; <footer>Rumi</footer></blockquote>
+<blockquote>&ldquo;Simplicity is a difficult thing to achieve.&rdquo; &mdash; <footer>Charlie Chaplin</footer></blockquote>
 
 </div>
