@@ -8,6 +8,6 @@
 <sub><i>Daily dose of inspiration quotes provided by [ZenQuotes API](https://zenquotes.io/) and images by [Unsplash](https://unsplash.com/).</i></sub>
 
 
-<blockquote>&ldquo;You miss 100% of the shots you don&#039;t take.&rdquo; &mdash; <footer>Wayne Gretzky</footer></blockquote>
+<blockquote>&ldquo;Today will never happen again. Don&#039;t waste it with a false start or no start at all.&rdquo; &mdash; <footer>Og Mandino</footer></blockquote>
 
 </div>
