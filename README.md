@@ -8,6 +8,6 @@
 <sub><i>Daily dose of inspiration quotes provided by [ZenQuotes API](https://zenquotes.io/) and images by [Unsplash](https://unsplash.com/).</i></sub>
 
 
-<blockquote>&ldquo;Simplicity is a difficult thing to achieve.&rdquo; &mdash; <footer>Charlie Chaplin</footer></blockquote>
+<blockquote>&ldquo;Don&#039;t gain the world and lose your soul. Wisdom is better than silver and gold.&rdquo; &mdash; <footer>Bob Marley</footer></blockquote>
 
 </div>
