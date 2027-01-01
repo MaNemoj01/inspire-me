@@ -8,6 +8,6 @@
 <sub><i>Daily dose of inspiration quotes provided by [ZenQuotes API](https://zenquotes.io/) and images by [Unsplash](https://unsplash.com/).</i></sub>
 
 
-<blockquote>&ldquo;Today is the oldest you&#039;ve ever been, and the youngest you&#039;ll ever be again.&rdquo; &mdash; <footer>Eleanor Roosevelt</footer></blockquote>
+<blockquote>&ldquo;What the eye doesn&#039;t see and the mind doesn&#039;t know, doesn&#039;t exist.&rdquo; &mdash; <footer>D. H. Lawrence</footer></blockquote>
 
 </div>
